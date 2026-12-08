@@ -46,7 +46,7 @@ var defaultOptions = {
     playerStart: [0, 10, 0],
     playerAutoStep: false,
     playerShadowComponent: true,
-    tickRate: 30,           // ticks per second
+    tickRate: 32,           // ticks per second
     maxRenderRate: 0,       // max FPS, 0 for uncapped 
     blockTestDistance: 10,
     stickyPointerLock: true,
@@ -88,7 +88,7 @@ export class Engine extends EventEmitter {
      *    playerStart: [0, 10, 0],
      *    playerAutoStep: false,
      *    playerShadowComponent: true,
-     *    tickRate: 30,           // ticks per second
+     *    tickRate: 32,           // ticks per second
      *    maxRenderRate: 0,       // max FPS, 0 for uncapped 
      *    blockTestDistance: 10,
      *    stickyPointerLock: true,
