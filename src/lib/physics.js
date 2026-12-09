@@ -5,7 +5,7 @@ import { Physics as VoxelPhysics } from 'voxel-physics-engine'
 
 
 var defaultOptions = {
-    gravity: [0, -16, 0],
+    gravity: [0, -20, 0],
     airDrag: 0.91,
 }
 
